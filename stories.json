@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-03",
+  "weekday": "Thursday",
+  "title": "The World in One Day",
+  "subtitle": "48 dated stories, 14 places mapped, 4 drawn scenes, map, UTC timeline and date check",
+  "stories": [
+    {
+      "time": "00:00",
+      "title": "Houthi missile debris hits Riyadh office tower, injuring four",
+      "source": "Al Jazeera",
+      "region": "Gulf",
+      "status": "CONFIRMED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:15",
+      "title": "Russian strikes kill 25 across Ukraine; German embassy in Kyiv damaged",
+      "source": "BBC",
+      "region": "Ukraine",
+      "status": "CONFIRMED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:15",
+      "title": "Famine warnings flashing red in Somalia, South Sudan and Sudan, UN says",
+      "source": "Al Jazeera",
+      "region": "East Africa",
+      "status": "REPORTED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:18",
+      "title": "Several US deportees injured in fire at building in Africa",
+      "source": "NYT",
+      "region": "East Africa",
+      "status": "REPORTED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:36",
+      "title": "Victoria Cross for soldier who ran into enemy fire to reach wounded comrade",
+      "source": "Guardian",
+      "region": "South Asia",
+      "status": "CONFIRMED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:51",
+      "title": "Court overturns order delaying execution of Fort Hood shooter",
+      "source": "NYT",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:55",
+      "title": "Rubio warns Ukraine war could spread; how NATO could be drawn in",
+      "source": "Al Jazeera",
+      "region": "Ukraine",
+      "status": "REPORTED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:59",
+      "title": "China says it ran combat-readiness air patrols over East China Sea",
+      "source": "CNA",
+      "region": "East Asia",
+      "status": "REPORTED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "01:22",
+      "title": "Prabowo urges civilian protection after Papua clashes leave 17 dead",
+      "source": "CNA",
+      "region": "Southeast Asia",
+      "status": "CONFIRMED",
+      "section": "War & Conflict"
+    },
+    {
+      "time": "00:01",
+      "title": "Charity warns Mahmood asylum overhaul will embed chaos and misery",
+      "source": "Guardian",
+      "region": "United Kingdom",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "00:29",
+      "title": "Judge dismisses Trump administration transgender sports case against Maine",
+      "source": "Al Jazeera",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "Politics"
+    },
+    {
+      "time": "00:32",
+      "title": "PM Wong tariff rebuttal signals Singapore concerns over US duties",
+      "source": "CNA",
+      "region": "Southeast Asia",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "00:36",
+      "title": "Paraguay former first lady charged with money laundering",
+      "source": "Al Jazeera",
+      "region": "South America",
+      "status": "CONFIRMED",
+      "section": "Politics"
+    },
+    {
+      "time": "00:49",
+      "title": "Watchdog finds ICE training ineffective after cuts for hiring spree",
+      "source": "Guardian",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:13",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "source": "BBC",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:20",
+      "title": "Democrats cool to shutdown fight over defunding the Iran war",
+      "source": "NYT",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:24",
+      "title": "Albanese government approves largest coalmine expansion in NSW history",
+      "source": "Guardian",
+      "region": "Oceania",
+      "status": "CONFIRMED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:26",
+      "title": "Attorney general calls Nvidia a good corporate citizen before Huang hearing",
+      "source": "Guardian",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:30",
+      "title": "Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "status": "REPORTED",
+      "section": "Politics"
+    },
+    {
+      "time": "01:32",
+      "title": "US attorney testifies in misconduct inquiry over failed Broadview Six case",
+      "source": "NYT",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "Politics"
+    },
+    {
+      "time": "00:01",
+      "title": "Petrol prices fall 16p in November, biggest monthly drop on record",
+      "source": "BBC",
+      "region": "United Kingdom",
+      "status": "CONFIRMED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:04",
+      "title": "OpenAI reverses plan to cut Grok Build access to its models",
+      "source": "CNA",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:32",
+      "title": "Trump Media turns to crypto allies to pay off debt",
+      "source": "NYT",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:35",
+      "title": "Japan services growth slows to six-month low in November, PMI shows",
+      "source": "CNA",
+      "region": "East Asia",
+      "status": "REPORTED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:39",
+      "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, report says",
+      "source": "CNA",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:52",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "source": "BBC",
+      "region": "United Kingdom",
+      "status": "CONFIRMED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "01:38",
+      "title": "US lawmakers say Nvidia lawyer contradicted Huang in closed-door testimony",
+      "source": "Guardian",
+      "region": "North America",
+      "status": "REPORTED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "01:51",
+      "title": "Monash IVF in trading halt over material data breach",
+      "source": "ABC Australia",
+      "region": "Oceania",
+      "status": "CONFIRMED",
+      "section": "Money & Tech"
+    },
+    {
+      "time": "00:16",
+      "title": "Pochettino makes worst Man Utd start for 105 years; next a must-win",
+      "source": "BBC",
+      "region": "United Kingdom",
+      "status": "CONFIRMED",
+      "section": "Sport"
+    },
+    {
+      "time": "00:27",
+      "title": "Yamal turns dazzling talent into decisive output for Barcelona",
+      "source": "CNA",
+      "region": "Europe",
+      "status": "REPORTED",
+      "section": "Sport"
+    },
+    {
+      "time": "00:33",
+      "title": "Arteta left frustrated as Arsenal draw streak goes on",
+      "source": "CNA",
+      "region": "United Kingdom",
+      "status": "REPORTED",
+      "section": "Sport"
+    },
+    {
+      "time": "00:35",
+      "title": "Five days, 12 games, 48 goals: what Premiership chaos teaches us",
+      "source": "BBC",
+      "region": "United Kingdom",
+      "status": "REPORTED",
+      "section": "Sport"
+    },
+    {
+      "time": "00:36",
+      "title": "Morocco Hakimi named African Player of the Year",
+      "source": "Al Jazeera",
+      "region": "North Africa",
+      "status": "CONFIRMED",
+      "section": "Sport"
+    },
+    {
+      "time": "01:12",
+      "title": "Ben Stokes laments sad Sandpapergate pile-on",
+      "source": "ABC Australia",
+      "region": "Oceania",
+      "status": "REPORTED",
+      "section": "Sport"
+    },
+    {
+      "time": "01:32",
+      "title": "Tree protester chains neck to fence during MotoGP works",
+      "source": "ABC Australia",
+      "region": "Oceania",
+      "status": "CONFIRMED",
+      "section": "Sport"
+    },
+    {
+      "time": "00:01",
+      "title": "Ibrahim Mahama tops annual art power list for second year running",
+      "source": "Guardian",
+      "region": "United Kingdom",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "00:01",
+      "title": "NHS could offer Wegovy to patients with serious fatty liver disease",
+      "source": "Guardian",
+      "region": "United Kingdom",
+      "status": "REPORTED",
+      "section": "World & Science"
+    },
+    {
+      "time": "00:01",
+      "title": "Universities in England face 1.4bn-pound loss as foreign students fall",
+      "source": "Guardian",
+      "region": "United Kingdom",
+      "status": "REPORTED",
+      "section": "World & Science"
+    },
+    {
+      "time": "00:02",
+      "title": "Priced out of paradise: Cape Town housing crisis",
+      "source": "Al Jazeera",
+      "region": "Southern Africa",
+      "status": "REPORTED",
+      "section": "World & Science"
+    },
+    {
+      "time": "00:57",
+      "title": "Bad Bunny tops Spotify list with nearly 20 billion streams in 2026",
+      "source": "CNA",
+      "region": "World",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:01",
+      "title": "Southern California digs out from record-breaking storm and heavy floods",
+      "source": "NYT",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:14",
+      "title": "Australians urged to limit time outside as mainland swelters in first summer heatwave",
+      "source": "Guardian",
+      "region": "Oceania",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:16",
+      "title": "Monthly global temperatures breach 2C benchmark for first time",
+      "source": "ABC Australia",
+      "region": "World",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:30",
+      "title": "Survivors of secret outback nuclear tests demand inclusion in UK inquiry",
+      "source": "ABC Australia",
+      "region": "Oceania",
+      "status": "REPORTED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:31",
+      "title": "World's largest wildlife bridge opens in Los Angeles",
+      "source": "Guardian",
+      "region": "North America",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "01:32",
+      "title": "Chinese cuisine gains landmark UNESCO recognition",
+      "source": "CNA",
+      "region": "East Asia",
+      "status": "CONFIRMED",
+      "section": "World & Science"
+    },
+    {
+      "time": "20:14",
+      "title": "Europa Clipper flies by Earth tonight, 3,200 km out west of Africa",
+      "source": "NASA",
+      "region": "Space",
+      "status": "SCHEDULED",
+      "section": "World & Science"
+    },
+    {
+      "time": "-",
+      "title": "Kim due home in Pyongyang today, Seoul intelligence expects",
+      "source": "Yonhap",
+      "region": "East Asia",
+      "status": "EXPECTED",
+      "section": "World & Science"
+    }
+  ]
+}
